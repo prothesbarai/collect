@@ -1,0 +1,101 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "demo-001",
+      "name": "Premium Basmati Rice 5kg",
+      "description": "Long grain aged basmati rice, perfect for biryani and polao.",
+      "price": 850,
+      "image": "https://picsum.photos/id/10/800/800.jpg",
+      "link": "https://painest.com/demo/product-001"
+    },
+    {
+      "id": "demo-002",
+      "name": "Mustard Oil 1 Litre",
+      "description": "Pure cold-pressed mustard oil, strong aroma and taste.",
+      "price": 245,
+      "image": "https://picsum.photos/id/11/800/800.jpg",
+      "link": "https://painest.com/demo/product-002"
+    },
+    {
+      "id": "demo-003",
+      "name": "Fresh Brown Eggs (12 pcs)",
+      "description": "Farm fresh brown eggs, rich in protein.",
+      "price": 150,
+      "image": "https://picsum.photos/id/12/800/800.jpg",
+      "link": "https://painest.com/demo/product-003"
+    },
+    {
+      "id": "demo-004",
+      "name": "Organic Honey 500g",
+      "description": "100% natural forest honey, no added sugar.",
+      "price": 620,
+      "image": "https://picsum.photos/id/13/800/800.jpg",
+      "link": "https://painest.com/demo/product-004"
+    },
+    {
+      "id": "demo-005",
+      "name": "Cotton Panjabi - Navy Blue",
+      "description": "Soft cotton panjabi with fine embroidery, ideal for Eid and occasions.",
+      "price": 1450,
+      "image": "https://picsum.photos/id/14/800/800.jpg",
+      "link": "https://painest.com/demo/product-005"
+    },
+    {
+      "id": "demo-006",
+      "name": "Women's Printed Three-Piece",
+      "description": "Comfortable cotton three-piece with printed kameez and dupatta.",
+      "price": 2200,
+      "image": "https://picsum.photos/id/15/800/800.jpg",
+      "link": "https://painest.com/demo/product-006"
+    },
+    {
+      "id": "demo-007",
+      "name": "Men's Leather Wallet",
+      "description": "Genuine leather bi-fold wallet with card slots.",
+      "price": 750,
+      "image": "https://picsum.photos/id/16/800/800.jpg",
+      "link": "https://painest.com/demo/product-007"
+    },
+    {
+      "id": "demo-008",
+      "name": "Wireless Bluetooth Earbuds",
+      "description": "Bluetooth 5.3 earbuds with charging case and 20 hours playtime.",
+      "price": 1890,
+      "image": "https://picsum.photos/id/17/800/800.jpg",
+      "link": "https://painest.com/demo/product-008"
+    },
+    {
+      "id": "demo-009",
+      "name": "Smart LED Desk Lamp",
+      "description": "Adjustable brightness desk lamp with USB charging port.",
+      "price": 980,
+      "image": "https://picsum.photos/id/18/800/800.jpg",
+      "link": "https://painest.com/demo/product-009"
+    },
+    {
+      "id": "demo-010",
+      "name": "Stainless Steel Water Bottle 750ml",
+      "description": "Double-wall insulated bottle, keeps drinks cold for 12 hours.",
+      "price": 560,
+      "image": "https://picsum.photos/id/19/800/800.jpg",
+      "link": "https://painest.com/demo/product-010"
+    },
+    {
+      "id": "demo-011",
+      "name": "Non-stick Frying Pan 26cm",
+      "description": "Durable non-stick pan with heat-resistant handle.",
+      "price": 1250,
+      "image": "https://picsum.photos/id/20/800/800.jpg",
+      "link": "https://painest.com/demo/product-011"
+    },
+    {
+      "id": "demo-012",
+      "name": "Handmade Nakshi Kantha Cushion Cover",
+      "description": "Traditional Bengali nakshi kantha embroidery, 16x16 inch.",
+      "price": 480,
+      "image": "https://picsum.photos/id/21/800/800.jpg",
+      "link": "https://painest.com/demo/product-012"
+    }
+  ]
+}

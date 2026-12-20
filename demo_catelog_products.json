@@ -5,7 +5,7 @@
       "id": "demo-001",
       "name": "Premium Basmati Rice 5kg",
       "description": "Long grain aged basmati rice, perfect for biryani and polao.",
-      "price": 890,
+      "price": 1890,
       "image": "https://picsum.photos/id/10/800/800.jpg",
       "link": "https://painest.com/demo/product-001"
     },
@@ -101,7 +101,15 @@
       "id": "demo-013",
       "name": "Premium Basmati Rice 5kg",
       "description": "Long grain aged basmati rice, perfect for biryani and polao.",
-      "price": 1290,
+      "price": 1590,
+      "image": "https://picsum.photos/id/10/800/800.jpg",
+      "link": "https://painest.com/demo/product-001"
+    },
+    {
+      "id": "demo-014",
+      "name": "Premium Basmati Rice 5kg",
+      "description": "Long grain aged basmati rice, perfect for biryani and polao.",
+      "price": 1090,
       "image": "https://picsum.photos/id/10/800/800.jpg",
       "link": "https://painest.com/demo/product-001"
     }

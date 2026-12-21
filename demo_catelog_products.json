@@ -7,6 +7,7 @@
       "description": "Long grain aged basmati rice, perfect for biryani and polao.",
       "price": 890,
       "discount_price": 790,
+      "variable_price": null,
       "category": "Grocery > Rice",
       "image": "https://picsum.photos/id/10/800/800.jpg",
       "link": "https://painest.com/demo/product-001"
@@ -17,6 +18,7 @@
       "description": "Pure cold-pressed mustard oil, strong aroma and taste.",
       "price": 245,
       "discount_price": 225,
+      "variable_price": "",
       "category": "Grocery > Cooking Oil",
       "image": "https://picsum.photos/id/11/800/800.jpg",
       "link": "https://painest.com/demo/product-002"
@@ -26,7 +28,8 @@
       "name": "Fresh Brown Eggs (12 pcs)",
       "description": "Farm fresh brown eggs, rich in protein.",
       "price": 150,
-      "discount_price": null,
+      "discount_price": 0,
+      "variable_price": null,
       "category": "Grocery > Eggs & Dairy",
       "image": "https://picsum.photos/id/12/800/800.jpg",
       "link": "https://painest.com/demo/product-003"
@@ -37,6 +40,7 @@
       "description": "100% natural forest honey, no added sugar.",
       "price": 620,
       "discount_price": 550,
+      "variable_price": 0,
       "category": "Grocery > Honey",
       "image": "https://picsum.photos/id/13/800/800.jpg",
       "link": "https://painest.com/demo/product-004"
@@ -45,8 +49,9 @@
       "id": "demo-005",
       "name": "Cotton Panjabi - Navy Blue",
       "description": "Soft cotton panjabi with fine embroidery, ideal for Eid and occasions.",
-      "price": 1450,
-      "discount_price": 1250,
+      "price": 0,
+      "discount_price": 0,
+      "variable_price": "1250 - 1450",
       "category": "Fashion > Men > Panjabi",
       "image": "https://picsum.photos/id/14/800/800.jpg",
       "link": "https://painest.com/demo/product-005"
@@ -55,8 +60,9 @@
       "id": "demo-006",
       "name": "Women's Printed Three-Piece",
       "description": "Comfortable cotton three-piece with printed kameez and dupatta.",
-      "price": 2200,
-      "discount_price": 1900,
+      "price": null,
+      "discount_price": null,
+      "variable_price": "1900 - 2200",
       "category": "Fashion > Women > Three-Piece",
       "image": "https://picsum.photos/id/15/800/800.jpg",
       "link": "https://painest.com/demo/product-006"
@@ -67,6 +73,7 @@
       "description": "Genuine leather bi-fold wallet with card slots.",
       "price": 750,
       "discount_price": 0,
+      "variable_price": "",
       "category": "Fashion > Men > Accessories",
       "image": "https://picsum.photos/id/16/800/800.jpg",
       "link": "https://painest.com/demo/product-007"
@@ -77,6 +84,7 @@
       "description": "Bluetooth 5.3 earbuds with charging case and 20 hours playtime.",
       "price": 1890,
       "discount_price": 1590,
+      "variable_price": 0,
       "category": "Electronics > Audio",
       "image": "https://picsum.photos/id/17/800/800.jpg",
       "link": "https://painest.com/demo/product-008"
@@ -87,6 +95,7 @@
       "description": "Adjustable brightness desk lamp with USB charging port.",
       "price": 980,
       "discount_price": 980,
+      "variable_price": null,
       "category": "Electronics > Lighting",
       "image": "https://picsum.photos/id/18/800/800.jpg",
       "link": "https://painest.com/demo/product-009"
@@ -97,6 +106,7 @@
       "description": "Double-wall insulated bottle, keeps drinks cold for 12 hours.",
       "price": 560,
       "discount_price": 600,
+      "variable_price": 0,
       "category": "Home & Kitchen > Drinkware",
       "image": "https://picsum.photos/id/19/800/800.jpg",
       "link": "https://painest.com/demo/product-010"
@@ -105,8 +115,9 @@
       "id": "demo-011",
       "name": "Non-stick Frying Pan 26cm",
       "description": "Durable non-stick pan with heat-resistant handle.",
-      "price": 1250,
-      "discount_price": 1099,
+      "price": 0,
+      "discount_price": 0,
+      "variable_price": "1099 - 1250",
       "category": "Home & Kitchen > Cookware",
       "image": "https://picsum.photos/id/20/800/800.jpg",
       "link": "https://painest.com/demo/product-011"
@@ -116,7 +127,8 @@
       "name": "Handmade Nakshi Kantha Cushion Cover",
       "description": "Traditional Bengali nakshi kantha embroidery, 16x16 inch.",
       "price": 480,
-      "discount_price": null,
+      "discount_price": 0,
+      "variable_price": null,
       "category": "Home & Decor > Cushion Covers",
       "image": "https://picsum.photos/id/21/800/800.jpg",
       "link": "https://painest.com/demo/product-012"
@@ -125,8 +137,9 @@
       "id": "demo-013",
       "name": "Premium Basmati Rice 5kg",
       "description": "Long grain aged basmati rice, perfect for biryani and polao.",
-      "price": 1290,
-      "discount_price": 1090,
+      "price": null,
+      "discount_price": null,
+      "variable_price": "1090 - 1290",
       "category": "Grocery > Rice",
       "image": "https://picsum.photos/id/10/800/800.jpg",
       "link": "https://painest.com/demo/product-001"
